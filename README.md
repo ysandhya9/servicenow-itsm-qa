@@ -1,4 +1,4 @@
-# ServiceNow ITSM Workflow Testing — QA Portfolio Project
+# ServiceNow ITSM Workflow Testing - QA Portfolio Project
 
 > **Personal QA portfolio project** demonstrating end-to-end software testing skills applied to ServiceNow ITSM workflows. All test artifacts are based on ServiceNow ITSM standard platform behavior, ITIL v4 process flows, and industry QA best practices.
 
